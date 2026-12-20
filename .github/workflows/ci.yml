@@ -69,7 +69,7 @@ jobs:
         if: steps.license.outputs.present == 'true'
         with:
           persist-credentials: false
-      - uses: game-ci/unity-test-runner@fa6ced25861c16ef56187828c43f76d00df43a23 # v4.3.2
+      - uses: game-ci/unity-test-runner@bc6f9fd0366fedf9f18b938c5e7a8e9d9714269a # v4.4.1
         if: steps.license.outputs.present == 'true'
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
